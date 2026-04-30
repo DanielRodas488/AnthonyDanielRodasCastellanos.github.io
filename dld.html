@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelia Hotels & Resorts | Innovación y Confort</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background-color: #0a0a0a; /* Fondo más oscuro para resaltar el logo */
+        }
+
+        /* Navegación */
+        nav {
+            background: rgba(26, 26, 26, 0.95);
+            padding: 0.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #333;
+        }
+
+        .nav-logo img {
+            height: 60px; /* Tamaño del logo en el menú */
+            vertical-align: middle;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+        }
+
+        nav ul li { margin-left: 25px; }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: #d4af37; }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-logo {
+            width: 250px; /* Logo más grande en el inicio */
+            margin-bottom: 20px;
+            filter: drop-shadow(0px 0px 15px rgba(212, 175, 55, 0.5));
+        }
+
+        /* Contenedor */
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #d4af37;
+            border-left: 4px solid #d4af37;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+        }
+
+        .card h3 { color: #d4af37; margin-top: 0; }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">
+            <img src="1000037078.png" alt="Aurelia Logo">
+        </div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#valores">Valores</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <img src="aurelia.jpg" alt="Aurelia Hotel Logo" class="hero-logo">
+        <h1>Excelencia en cada detalle</h1>
+        <p style="font-size: 1.2rem; color: #d4af37;">Tecnología avanzada y servicio excepcional</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="nosotros">
+            <h2>Acerca de Aurelia</h2>
+            <p>Dedicados a ofrecer servicios de hospedaje modernos e innovadores. Nos enfocamos en una experiencia única mediante el uso de tecnología inteligente, adaptándonos a las necesidades de turistas, ejecutivos y parejas que buscan lo mejor.</p>
+        </section>
+
+        <section id="valores">
+            <h2>Nuestros Pilares</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Innovación</h3>
+                    <p>Mejora continua mediante tecnología que facilita la estancia del huésped.</p>
+                </div>
+                <div class="card">
+                    <h3>Calidad</h3>
+                    <p>Servicios de alto nivel que cumplen con los estándares más exigentes.</p>
+                </div>
+                <div class="card">
+                    <h3>Sostenibilidad</h3>
+                    <p>Prácticas responsables para proteger nuestro medio ambiente.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Aurelia Hotels & Resorts &copy; 2026 | STO BACO "D"</p>
+    </footer>
+
+</body>
+</html>
